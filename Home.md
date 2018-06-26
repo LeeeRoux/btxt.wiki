@@ -1,7 +1,7 @@
 English is not mother-language so please don't judge my bad grammer ^^.<br>
 **btxt-module**<br>
 by `Hota`<br>
-`npm install btxt-module
+`npm install btxt-module`<br>
 Methods<br>
 `.charA.a` - list of letter `a (Lowercase)` [Array]<br>
 `.charA.A  - list of letter `a (Uppercase)` [Array]<br>
