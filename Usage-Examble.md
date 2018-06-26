@@ -12,7 +12,7 @@ if (message.content.substring(0, 1) == '!') {
         args = args.splice(1);      
 switch(cmd) {         
  case 'btxt':
-//lets say someone sent "!btxt Hello World". arg_btxt is gonna be "chars.btxt("Hello World")'s value"
+//lets say someone sent "!btxt Hello World". arg_btxt is gonna be "whats chars.btxt("Hello World") return"
  var arg_btxt = chars.btxt(message.content.substring(6));
  message.channel.send(`**${message.author.username}** - ${arg_btxt}`);
 break;
