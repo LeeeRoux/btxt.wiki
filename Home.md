@@ -1,4 +1,4 @@
-English is not mother-language so please don't judge my bad grammer ^^.
+English is not mother-language so please don't judge my bad grammer ^^.<br>
 **btxt-module**<br>
 by `Hota`<br>
 Here's a list of its methods<br>
