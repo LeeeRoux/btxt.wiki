@@ -7,6 +7,7 @@ const chars = require("btxt-module");
 client.on('message', message => {
 //Ignore bots messages
 if (message.author.bot) return;
+//Command prefix
 if (message.content.substring(0, 1) == '!') {
         var args = message.content.substring(1).split(' '), cmd = args[0];
         args = args.splice(1);      
