@@ -1,6 +1,5 @@
-English is not mother-language so please don't judge my bad grammer ^^.<br>
+Hello there<br>
 **btxt-module**<br>
-by `Hota`<br>
 `npm install btxt-module`<br>
 Methods<br>
 `.charA.a` - list of letter `a (Lowercase)` [Array]<br>
