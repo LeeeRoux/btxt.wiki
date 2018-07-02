@@ -1,4 +1,4 @@
-Examble in discord bot
+Example in discord bot
 ```js
 const Discord = require("discord.js"), client = new Discord.Client();
 //Loading the btxt-module
