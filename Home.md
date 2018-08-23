@@ -1,10 +1,13 @@
-Hello there<br>
-**btxt-module**<br>
-`npm install btxt-module`<br>
-Methods<br>
-`.charA.a` - list of letter `a (Lowercase)` [Array]<br>
-`.charA.A` - list of letter `a (Uppercase)` [Array]<br>
-   -  `.char*All letters A - Z Lowercase & Uppercase*`<br>
-`.randomChar([array])` - e.g `chars.randomChar(chars.charZ.z)` returns string || ? in error.<br>
-`.btxt("string")` - e.g `chars.btxt("Hello, This will turn into custumize letters")` returns string || TypeError.<br>
-Click [Here](https://github.com/LeeeRoux/btxt-module/wiki/usage-example/) for usage
+btxt module
+===========
+Current version `1.0.0`
+btxt is a collection of over 620 customized letters
+> npm i btxt@latest
+e.g.
+```js
+const chars = require('btxt');
+chars.charA.a //A list of many customized letter 'a'
+chars.btxt('Hello World!')
+//Output: Ħȩŀḹ๑ Ŵ๏ṝḹժ!
+```
+_Module still on process_
