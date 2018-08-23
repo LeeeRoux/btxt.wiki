@@ -12,5 +12,6 @@ chars.btxt('Hello World!')
 ```
 ## Broswer Version
 ```html
-<script src='https://unpkg.com/btxt/Index.js'></script>```
+<script src='https://unpkg.com/btxt/Index.js'></script>
+```
 _Module still on process_
