@@ -1,6 +1,6 @@
 btxt module
 ===========
-Current version `1.1.0`<br>
+Current version `1.2.0`<br>
 Btxt is a collection of over 620 customized letters!
 > npm i btxt@latest
 e.g.
